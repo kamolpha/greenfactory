@@ -1,10 +1,10 @@
-<!-- solutions.html -->
+<!-- news.html -->
 <!DOCTYPE html>
 <html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>โซลูชันของเรา | Greenfactory Insight</title>
+    <title>ข่าวสารและกิจกรรม | Greenfactory Insight</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -12,58 +12,291 @@
 </head>
 <body>
 
+    <!-- รองรับคอมโพเนนต์เมนูบาร์จากไฟล์ JS -->
     <div id="navbar-container"></div>
 
-    <section class="solutions-hero">
-        <div class="sol-hero-text">
-            <span class="tag-title">โซลูชันของเรา</span>
-            <h1 class="main-sol-title">ครบทุกการจัดการ<br>เพื่อโรงงานอุตสาหกรรมที่ยั่งยืน</h1>
-            <p class="main-sol-desc">แพลตฟอร์มที่ช่วยให้โรงงานอุตสาหกรรมบริหารจัดการพลังงาน ทรัพยากร ของเสีย และมลพิษได้อย่างอัจฉริยะ</p>
-            <button class="btn-green-arrow">ดูภาพรวมแพลตฟอร์ม <span>→</span></button>
+    <!-- ส่วนที่ 1: ส่วนหัวหน้าเว็บ (Hero Section) พร้อมพื้นหลังโปร่งแสง -->
+    <section class="news-hero">
+        <div class="news-hero-content">
+            <span class="news-subtitle-green">ข่าวสารและกิจกรรม</span>
+            <h1 class="news-title">อัปเดตทุกความเคลื่อนไหว เพื่อโรงงานอุตสาหกรรมที่ยั่งยืน</h1>
+            <p class="news-desc">ติดตามข่าวสาร กฎหมาย กิจกรรมสัมมนา และแนวโน้มด้านสิ่งแวดล้อม ที่จะช่วยให้ธุรกิจของคุณก้าวทันโลกและเติบโตได้อย่างยั่งยืน</p>
         </div>
     </section>
 
-    <div class="tabs-container">
-        <button class="tab-btn active">🟢 ทั้งหมด</button>
-        <button class="tab-btn">⚡ การจัดการพลังงาน</button>
-        <button class="tab-btn">🌱 การจัดการคาร์บอน</button>
-        <button class="tab-btn">💧 การจัดการทรัพยากร</button>
-        <button class="tab-btn">🗑️ การจัดการของเสีย</button>
-    </div>
-
-    <section class="solutions-grid-section">
-        <div class="section-header">
-            <h2>โซลูชันหลักของเรา</h2>
-            <p>ตอบโจทย์ทุกความท้าทายด้านสิ่งแวดล้อมในโรงงานอุตสาหกรรม</p>
+    <!-- ส่วนที่ 2: ข่าวสารล่าสุด (4 คอลัมน์ ขอบโค้ดมนตามรูปดีไซน์) -->
+    <section class="section-container">
+        <div class="section-title-bar">
+            <h2>📝 ข่าวสารล่าสุด</h2>
+            <a href="#" class="view-all-link">ดูข่าวสารทั้งหมด →</a>
         </div>
-        <div class="sol-grid">
-            <div class="sol-card">
-                <div class="card-head"><div><h3>Energy Management</h3><p class="th-sub">การจัดการพลังงาน</p></div><span class="card-icon">⚡</span></div>
-                <p class="card-desc">ติดตาม วิเคราะห์ และควบคุมการใช้พลังงานแบบเรียลไทม์ ลดต้นทุนและเพิ่มประสิทธิภาพ</p>
-                <div class="card-preview-img">[ กราฟจำลอง ]</div>
-                <a href="#" class="card-more">ดูรายละเอียด <span>→</span></a>
+        
+        <div class="news-grid-4">
+            <!-- การ์ดข่าวที่ 1: สิ่งแวดล้อม -->
+            <div class="news-card">
+                <div class="news-img-holder" style="background: url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=400') center/cover;"></div>
+                <div class="news-card-body">
+                    <div>
+                        <div class="news-meta">
+                            <span class="badge badge-env">สิ่งแวดล้อม</span>
+                            <span class="date">📅 15 พ.ค. 2567</span>
+                        </div>
+                        <h3>ประเทศไทยประกาศเป้าหมาย Net Zero 2065</h3>
+                        <p>ครม. เห็นชอบแผนลดก๊าซเรือนกระจกของประเทศ มุ่งสู่ความเป็นกลางทางคาร์บอนในปี 2065</p>
+                    </div>
+                    <a href="#" class="read-more">อ่านเพิ่มเติม →</a>
+                </div>
             </div>
-            <div class="sol-card">
-                <div class="card-head"><div><h3>Carbon Management</h3><p class="th-sub">การจัดการคาร์บอน</p></div><span class="card-icon">🌱</span></div>
-                <p class="card-desc">คำนวณ ติดตาม และรายงานการปล่อยก๊าซเรือนกระจก สู่เป้าหมาย Net Zero</p>
-                <div class="card-preview-img">[ กราฟจำลอง ]</div>
-                <a href="#" class="card-more">ดูรายละเอียด <span>→</span></a>
+
+            <!-- การ์ดข่าวที่ 2: กฎหมายและมาตรฐาน -->
+            <div class="news-card">
+                <div class="news-img-holder" style="background: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=400') center/cover;"></div>
+                <div class="news-card-body">
+                    <div>
+                        <div class="news-meta">
+                            <span class="badge badge-law">กฎหมายและมาตรฐาน</span>
+                            <span class="date">📅 13 พ.ค. 2567</span>
+                        </div>
+                        <h3>ประกาศกฎหมายสิ่งแวดล้อมใหม่ ปี 2567</h3>
+                        <p>รวบรวมกฎหมายและข้อบังคับที่โรงงานควรรู้ และมีผลบังคับใช้ในปี 2567</p>
+                    </div>
+                    <a href="#" class="read-more">อ่านเพิ่มเติม →</a>
+                </div>
             </div>
-            <div class="sol-card">
-                <div class="card-head"><div><h3>Water Management</h3><p class="th-sub">การจัดการน้ำ</p></div><span class="card-icon">💧</span></div>
-                <p class="card-desc">ตรวจสอบการใช้น้ำ วิเคราะห์การใช้และค้นหาการรั่วไหล เพื่อลดการสูญเสีย</p>
-                <div class="card-preview-img">[ กราฟจำลอง ]</div>
-                <a href="#" class="card-more">ดูรายละเอียด <span>→</span></a>
+
+            <!-- การ์ดข่าวที่ 3: พลังงาน -->
+            <div class="news-card">
+                <div class="news-img-holder" style="background: url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=400') center/cover;"></div>
+                <div class="news-card-body">
+                    <div>
+                        <div class="news-meta">
+                            <span class="badge badge-energy">พลังงาน</span>
+                            <span class="date">📅 10 พ.ค. 2567</span>
+                        </div>
+                        <h3>เทคโนโลยีลดการใช้พลังงานในโรงงาน</h3>
+                        <p>แนวทางและเทคโนโลยีที่จะช่วยลดการใช้พลังงาน และลดต้นทุนอย่างมีประสิทธิภาพ</p>
+                    </div>
+                    <a href="#" class="read-more">อ่านเพิ่มเติม →</a>
+                </div>
             </div>
-            <div class="sol-card">
-                <div class="card-head"><div><h3>Waste Management</h3><p class="th-sub">การจัดการของเสีย</p></div><span class="card-icon">🗑️</span></div>
-                <p class="card-desc">บริหารจัดการของเสียทุกประเภท ติดตามปริมาณ และเพิ่มอัตราการรีไซเคิล</p>
-                <div class="card-preview-img">[ กราฟจำลอง ]</div>
-                <a href="#" class="card-more">ดูรายละเอียด <span>→</span></a>
+
+            <!-- การ์ดข่าวที่ 4: ESG -->
+            <div class="news-card">
+                <div class="news-img-holder" style="background: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=400') center/cover;"></div>
+                <div class="news-card-body">
+                    <div>
+                        <div class="news-meta">
+                            <span class="badge badge-esg">ESG</span>
+                            <span class="date">📅 8 พ.ค. 2567</span>
+                        </div>
+                        <h3>ESG เทรนด์สำคัญที่ธุรกิจต้องให้ความสำคัญ</h3>
+                        <p>เจาะลึกแนวโน้ม ESG ที่กำลังเปลี่ยนแปลงโลกธุรกิจ และวิธีเริ่มต้นสำหรับโรงงานอุตสาหกรรม</p>
+                    </div>
+                    <a href="#" class="read-more">อ่านเพิ่มเติม →</a>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- ส่วนที่ 3: กิจกรรมและงานสัมมนา (พร้อมป้ายระบุวันที่แบบลอยตัว) -->
+    <section class="section-container bg-light-gray">
+        <div class="section-title-bar">
+            <h2>📅 กิจกรรมและงานสัมมนา</h2>
+            <a href="#" class="view-all-link">ดูทั้งหมด →</a>
+        </div>
+
+        <div class="event-grid">
+            <!-- กิจกรรมที่ 1 -->
+            <div class="event-card">
+                <div class="event-img-holder" style="background: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=400') center/cover;">
+                    <div class="event-date-badge"><span class="day">25</span><span class="month">มิ.ย. 2567</span></div>
+                </div>
+                <div class="event-card-body">
+                    <div>
+                        <span class="event-type">สัมมนาออนไลน์</span>
+                        <h4 class="event-title">Smart Factory for Sustainable Future</h4>
+                    </div>
+                    <div>
+                        <p class="event-meta-info">🕒 09:00 - 12:00 น.</p>
+                        <p class="event-meta-info">📍 ออนไลน์ (Zoom)</p>
+                        <a href="#" class="btn-register">ลงทะเบียน</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- กิจกรรมที่ 2 -->
+            <div class="event-card">
+                <div class="event-img-holder" style="background: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=400') center/cover;">
+                    <div class="event-date-badge"><span class="day">10</span><span class="month">ก.ค. 2567</span></div>
+                </div>
+                <div class="event-card-body">
+                    <div>
+                        <span class="event-type">สัมมนา</span>
+                        <h4 class="event-title">Carbon Management Strategy 2024</h4>
+                    </div>
+                    <div>
+                        <p class="event-meta-info">🕒 13:00 - 16:30 น.</p>
+                        <p class="event-meta-info">📍 โรงแรมโนโวเทล กรุงเทพฯ</p>
+                        <a href="#" class="btn-register">ลงทะเบียน</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- กิจกรรมที่ 3 -->
+            <div class="event-card">
+                <div class="event-img-holder" style="background: url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=400') center/cover;">
+                    <div class="event-date-badge"><span class="day">28</span><span class="month">ส.ค. 2567</span></div>
+                </div>
+                <div class="event-card-body">
+                    <div>
+                        <span class="event-type">เวิร์กชอป</span>
+                        <h4 class="event-title">Waste Reduction Workshop</h4>
+                    </div>
+                    <div>
+                        <p class="event-meta-info">🕒 09:00 - 16:00 น.</p>
+                        <p class="event-meta-info">📍 นิคมอุตสาหกรรมบางปู</p>
+                        <a href="#" class="btn-register">ลงทะเบียน</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- กิจกรรมที่ 4 -->
+            <div class="event-card">
+                <div class="event-img-holder" style="background: url('https://images.unsplash.com/photo-1507537297725-24a1c029d3ca?q=80&w=400') center/cover;">
+                    <div class="event-date-badge"><span class="day">19</span><span class="month">ก.ย. 2567</span></div>
+                </div>
+                <div class="event-card-body">
+                    <div>
+                        <span class="event-type">สัมมนา</span>
+                        <h4 class="event-title">Update กฎหมายสิ่งแวดล้อม 2567</h4>
+                    </div>
+                    <div>
+                        <p class="event-meta-info">🕒 09:00 - 12:00 น.</p>
+                        <p class="event-meta-info">📍 ออนไลน์ (Zoom)</p>
+                        <a href="#" class="btn-register">ลงทะเบียน</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนที่ 4: ดาวน์โหลดเอกสาร & ฟอร์มสมัครรับข้อมูลข่าวสาร (Newsletter) -->
+    <section class="section-container">
+        <div class="split-grid">
+            <!-- ฝั่งซ้าย: ดาวน์โหลดเอกสาร -->
+            <div>
+                <div class="section-title-bar">
+                    <h2>ดาวน์โหลดเอกสารและรายงาน</h2>
+                    <a href="#" class="view-all-link">ดูทั้งหมด →</a>
+                </div>
+                <ul class="download-list">
+                    <li>
+                        <span class="doc-icon">📄</span>
+                        <div class="doc-details">
+                            <p class="doc-name">แนวทางการจัดทำคาร์บอนฟุตพริ้นท์ขององค์กร (ISO 14064-1)</p>
+                            <p class="doc-size">PDF • 2.4 MB</p>
+                        </div>
+                        <button class="btn-download">📥</button>
+                    </li>
+                    <li>
+                        <span class="doc-icon">📄</span>
+                        <div class="doc-details">
+                            <p class="doc-name">คู่มือการจัดการพลังงานในโรงงานอุตสาหกรรม</p>
+                            <p class="doc-size">PDF • 3.1 MB</p>
+                        </div>
+                        <button class="btn-download">📥</button>
+                    </li>
+                    <li>
+                        <span class="doc-icon">📄</span>
+                        <div class="doc-details">
+                            <p class="doc-name">สรุปมาตรฐาน ISO 50001:2018</p>
+                            <p class="doc-size">PDF • 1.8 MB</p>
+                        </div>
+                        <button class="btn-download">📥</button>
+                    </li>
+                    <li>
+                        <span class="doc-icon">📄</span>
+                        <div class="doc-details">
+                            <p class="doc-name">Checklist การตรวจประเมินสิ่งแวดล้อมในโรงงาน</p>
+                            <p class="doc-size">PDF • 1.2 MB</p>
+                        </div>
+                        <button class="btn-download">📥</button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- ฝั่งขวา: การ์ดสมัครข่าวสาร -->
+            <div class="newsletter-card-inside">
+                <div class="newsletter-header-box">
+                    <span class="mail-large-icon">✉️</span>
+                    <div>
+                        <h3>ไม่พลาดทุกข่าวสารและกิจกรรม</h3>
+                        <p>สมัครรับข่าวสาร อัปเดตล่าสุด และกิจกรรมดีๆ สำหรับโรงงานอุตสาหกรรม</p>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <input type="email" placeholder="กรอกอีเมลของคุณ" class="input-email">
+                    <button class="btn-subscribe">สมัครรับข่าวสาร</button>
+                </div>
+                <div class="newsletter-benefits">
+                    <div><span>🔔</span><p>อัปเดตข่าวสาร<br>ก่อนใคร</p></div>
+                    <div><span>📖</span><p>เนื้อหาความรู้<br>จากผู้เชี่ยวชาญ</p></div>
+                    <div><span>📆</span><p>เชิญร่วมกิจกรรม<br>และสัมมนาพิเศษ</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนที่ 5: ท้ายเว็บไซต์ (Footer เต็มรูปแบบตามรูปภาพ) -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo" style="margin-bottom: 20px;">
+                    <span class="logo-icon">🍃</span>
+                    <div>
+                        <span class="logo-title">GREENFACTORY</span>
+                        <span class="logo-subtitle">INSIGHT</span>
+                    </div>
+                </div>
+                <p class="footer-brand-desc">แพลตฟอร์มบริหารจัดการพลังงาน ทรัพยากร และสิ่งแวดล้อมสำหรับโรงงานอุตสาหกรรม สู่การเติบโตอย่างยั่งยืน</p>
+                <div class="footer-social-icons">
+                    <span>🌐</span> <span>🔵</span> <span>🟢</span>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h5>เมนูลัด</h5>
+                <ul>
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="about.html">เกี่ยวกับเรา</a></li>
+                    <li><a href="solutions.html">โซลูชัน</a></li>
+                    <li><a href="news.html">ข่าวสารและกิจกรรม</a></li>
+                    <li><a href="#">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>โซลูชันของเรา</h5>
+                <ul>
+                    <li><a href="#">การจัดการพลังงาน</a></li>
+                    <li><a href="#">การจัดการคาร์บอน</a></li>
+                    <li><a href="#">การจัดการน้ำ</a></li>
+                    <li><a href="#">การจัดการของเสีย</a></li>
+                    <li><a href="#">การจัดการสารเคมี</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>ติดต่อเรา</h5>
+                <p class="contact-info-text">📞 02-123-4567</p>
+                <p class="contact-info-text">✉️ info@greenfactoryinsight.com</p>
+                <p class="contact-info-text">📍 123/45 อาคารกรีนทาวเวอร์ ชั้น 12 ถ.วิภาวดีรังสิต แขวงจตุจักร เขตจตุจักร กรุงเทพฯ 10900</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 GreenFactory Insight. All rights reserved.</p>
+            <p><a href="#">นโยบายความเป็นส่วนตัว</a> | <a href="#" style="margin-left: 10px;">เงื่อนไขการใช้งาน</a></p>
+        </div>
+    </footer>
+
+    <!-- ดึงคอมโพเนนต์เมนูบาร์ -->
     <script src="navbar-component.js"></script>
 </body>
 </html>
