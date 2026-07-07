@@ -1,0 +1,56 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรก | Greenfactory Insight</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- กล่องเปล่าสำหรับรองรับคอมโพเนนต์เมนูบาร์จากไฟล์ JS -->
+    <div id="navbar-container"></div>
+
+    <!-- ส่วนเนื้อหาหลัก (Hero Section) -->
+    <section class="hero-container">
+        <div class="hero-content">
+            <h1 class="main-title">
+                เพราะอนาคต<br>
+                เริ่มต้นจาก<br>
+                <span class="highlight-text">การเลือกที่ยั่งยืน</span>
+            </h1>
+            <hr class="title-line">
+            <p class="sub-title">
+                เราขับเคลื่อนโรงงานอุตสาหกรรมสู่อนาคต<br>
+                ด้วยการจัดการพลังงานอย่างชาญฉลาด<br>
+                เพื่อโลกที่ดีกว่า สำหรับทุกคน
+            </p>
+            <div class="cta-area">
+                <button class="btn-play">▶</button>
+                <span class="cta-text">ดูวิสัยทัศน์ของเรา</span>
+            </div>
+        </div>
+
+        <div class="quote-box">
+            <span class="quote-mark">“</span>
+            <p>พลังงานที่เราใช้วันนี้<br>กำหนดโลกที่เราอยากเห็นในวันหน้า</p>
+        </div>
+
+        <div class="bottom-bar">
+            <div class="bottom-features">
+                <div class="feature-item"><span class="feature-icon">⚙️</span><p>ประหยัดพลังงาน<br>อย่างมีประสิทธิภาพ</p></div>
+                <div class="feature-item"><span class="feature-icon">🌍</span><p>ลดผลกระทบต่อสิ่งแวดล้อม<br>อย่างยั่งยืน</p></div>
+                <div class="feature-item"><span class="feature-icon">📊</span><p>เพิ่มขีดความสามารถ<br>ในการแข่งขันของธุรกิจ</p></div>
+            </div>
+            <div class="scroll-down"><span>|</span><p>SCROLL</p></div>
+        </div>
+    </section>
+
+    <!-- เรียกใช้คอมโพเนนต์เมนูบาร์ -->
+    <script src="navbar-component.js"></script>
+</body>
+</html>
